@@ -1,0 +1,8 @@
+Origin: Mahmudul Repo
+Label: Mahmudul Repo
+Suite: stable
+Version: 1.0
+Codename: ios3
+Architectures: iphoneos-arm
+Components: main
+Description: AssistiveTouch for iPhone 3G / iPhone OS 3.1.3
