@@ -1,6 +1,6 @@
 Package: com.mahmudul.assistivetouch3g
 Name: AssistiveTouch3G
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm
 Description: Custom AssistiveTouch for iPhone 3G on iPhone OS 3.1.3. Floating button, tap for menu: Home, Lock Screen, Screenshot, Volume Down, Volume Up, Close. Drag to move, snaps to edge.
 Maintainer: Mahmudul
@@ -8,7 +8,7 @@ Author: Mahmudul
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 3.1), firmware (<< 4.0)
 Filename: debs/AssistiveTouch3G_1.0.0_iphoneos-arm.deb
-Size: 15196
-MD5sum: b767b62d90507c1559136bcad62200a7
-SHA1: c14ff391b57ae1a1a3215443b2d52dd17ef1f5bc
-SHA256: 7342b566133bd7190490911d8524e45fb71ec68ded769fb74cabb6d142af8d39
+Size: 16648
+MD5sum: 1e1ce97c173ca9ed9b1c60ef41b0bb4e
+SHA1: 2fdb97c0f5e48c89aeba8faa7e4e29e9322b09b6
+SHA256: 6af3d3d4e944ebc79272cf412257c2512b02e9aa00045f0171fd788413adb92e
